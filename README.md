@@ -21,7 +21,7 @@ pip install selenium
 ```
 2. Run the script:
 ```
-test.py
+cookie_clicker_bot.py
 ```
 3. Watch the bot play automatically for 5 minutes
 
